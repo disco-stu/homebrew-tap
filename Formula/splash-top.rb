@@ -1,8 +1,8 @@
 class SplashTop < Formula
   desc "Real-time ncurses monitor for the local Splash LLM server"
   homepage "https://github.com/disco-stu/splash-top"
-  url "https://github.com/disco-stu/splash-top/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "9a98fe168210ca827379ea8ac3fb1350d5ce5731235ad2fa7d543e4cbe254802"
+  url "https://github.com/disco-stu/splash-top/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "125b43154821407f0a1ef3350476a3d040029302f66fa1ff421283e9e6d692b8"
   license "MIT"
   head "https://github.com/disco-stu/splash-top.git", branch: "main"
 
